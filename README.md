@@ -1,20 +1,31 @@
+<div align="center">
+
 # AutoAuthInstall
 
-[![Platform](https://img.shields.io/badge/Platform-macOS-000000?style=flat-square)](https://github.com/ossmirror-ops/AutoAuthInstall)
-[![Python](https://img.shields.io/badge/Python-PyQt-3776ab?style=flat-square)](https://www.python.org/)
-[![Maintainer](https://img.shields.io/badge/Maintainer-%40ossmirror--ops-10b981?style=flat-square)](https://github.com/ossmirror-ops)
+<p>Lightweight macOS installation assistant with a clean PyQt GUI for streamlined app authorization.</p>
 
-Lightweight macOS installation assistant featuring a clean PyQt GUI for streamlined application authorization and deployment.
+<p>
+<img src="https://img.shields.io/badge/Platform-macOS-000000?style=flat-square" alt="macOS"> <img src="https://img.shields.io/badge/UI-PyQt-3776ab?style=flat-square" alt="PyQt">
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square" alt="License"></a>
+</p>
+
+<p><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
+
+</div>
+
+---
 
 ## Overview
 
-AutoAuthInstall provides a visual desktop interface on macOS to simplify quarantine removal, permission verification, and local application installation steps without requiring repetitive terminal commands.
+AutoAuthInstall wraps routine macOS quarantine attribute cleanup, permission checks, and local package installation steps into a clean, guided desktop interface.
 
 ## Key Features
 
-- **Visual Workflow**: Drag-and-drop and guided GUI actions built with Python and PyQt.
-- **Streamlined Authorization**: Automates standard macOS Gatekeeper / quarantine attribute checks for trusted local packages.
-- **Standalone Distribution**: Available as a packaged macOS binary via [GitHub Releases](https://github.com/ossmirror-ops/AutoAuthInstall/releases).
+| Capability | Description |
+|---|---|
+| **Guided GUI** | Drag-and-drop PyQt interface designed for quick local application onboarding. |
+| **Quarantine Handling** | Simplifies standard Gatekeeper authorization steps for trusted local packages. |
+| **Release Binaries** | Prebuilt macOS packages available directly from GitHub Releases. |
 
 ## Quick Start
 
@@ -25,6 +36,10 @@ pip install -r requirements.txt
 python main.py
 ```
 
-## Maintainer
+## Security
 
-Maintained by [David Martinez (`@ossmirror-ops`)](https://github.com/ossmirror-ops) · [ossmirror.org](https://ossmirror.org)
+Please review [SECURITY.md](SECURITY.md) or email `security@ossmirror.org` for responsible disclosure.
+
+## License
+
+Distributed under the [MIT License](LICENSE). Copyright &copy; 2026 [David Martinez (`@ossmirror-ops`)](https://github.com/ossmirror-ops) · [ossmirror.org](https://ossmirror.org).
